@@ -1,16 +1,8 @@
 <?php
-
-session_start();
-
-$servername="localhost";
-$username="root";
-$password="";
-$dbname="dbmovies";
-
-$con = mysqli_connect($servername, $username, $password, $dbname);
-
-if(!$con){
-    die("Cannot Establish The Connection");
+// Start the session if it isn't already running
+if (session_status() === PHP_SESSION_NONE) {
+    session_start();
 }
 
-?> 
+// Database connection (settings live in db_config.php in the project root)
+require_once __DIR__ . '/../db_config.php';

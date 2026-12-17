@@ -84,7 +84,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['confirm_payment'])) {
                 // Production URL: https://epay.esewa.com.np/api/epay/main/v2/form
 
                 $transaction_uuid = 'BK-' . $bookingid . '-' . time();
-                $base             = (isset($_SERVER['HTTPS']) ? 'https' : 'http') . '://' . $_SERVER['HTTP_HOST'];
+                $base             = cx_base_url();
                 $success_url      = $base . '/esewa_callback.php?bookingid=' . $bookingid;
                 $failure_url      = $base . '/payment.php?bookingid=' . $bookingid . '&esewa_failed=1';
 

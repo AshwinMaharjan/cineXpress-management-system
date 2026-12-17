@@ -57,7 +57,7 @@ $product_delivery_charge = "0";
 
 // ── URLs ──────────────────────────────────────────────────────
 // Update $base_url to match your domain in production
-$base_url    = "http://localhost/updated_cinema_hall";   // ← change this
+$base_url    = cx_base_url();   // works locally and online (see db_config.php)
 $success_url = $base_url . "/booking_esewa_success.php";
 $failure_url = $base_url . "/booking_esewa_failure.php";
 

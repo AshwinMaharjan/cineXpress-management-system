@@ -1,20 +1,8 @@
 <?php
-// Check if a session is already started before calling session_start()
+// Start the session if it isn't already running
 if (session_status() === PHP_SESSION_NONE) {
     session_start();
 }
 
-// Database connection
-$servername = "localhost";  // Your database host (usually localhost)
-$user = "root";       // Your database username
-$pass = "";           // Your database password (default is empty for XAMPP)
-$dbname = "dbmovies"; // Your database name
-
-$con = mysqli_connect($servername, $user, $pass, $dbname);
-
-// Check connection
-if (!$con) {
-    die("Connection failed: " . mysqli_connect_error());
-}
-?>
- 
+// Database connection (settings live in db_config.php in the project root)
+require_once __DIR__ . '/db_config.php';
