@@ -51,7 +51,7 @@
             <footer class="footer">
     <div class="container">
         <p>&copy; Copyright 2025. All rights reserved. <br><br>
-          <b>Designed by Ashwin Maharjan</b> </p>
+          <b>Designed by <a href="https://www.instagram.com/__ashwin07__/" target="_blank" rel="noopener noreferrer" style="color: inherit;">Ashwin Maharjan</a></b> </p>
     </div>
 </footer>
 

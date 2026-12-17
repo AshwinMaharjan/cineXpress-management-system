@@ -240,7 +240,7 @@
 
             <p class="footer__credit">
                 Designed &amp; Developed by
-                <span class="footer__credit-name">Ashwin Maharjan</span>
+                <a class="footer__credit-name" href="https://www.instagram.com/__ashwin07__/" target="_blank" rel="noopener noreferrer">Ashwin Maharjan</a>
             </p>
 
             <div class="footer__back-top">

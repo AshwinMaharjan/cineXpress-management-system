@@ -521,6 +521,13 @@ img { display: block; max-width: 100%; }
 .footer__credit-name {
     color: var(--accent);
     font-weight: 700;
+    text-decoration: none;
+    transition: opacity 0.2s ease;
+}
+
+a.footer__credit-name:hover {
+    text-decoration: underline;
+    opacity: 0.85;
 }
 
 /* Pulsing heart */
