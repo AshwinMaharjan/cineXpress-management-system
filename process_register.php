@@ -77,7 +77,9 @@ if (!$error) {
     if (!$stmt) {
         $error = "Something went wrong. Please try again.";
     } else {
-        $stmt->bind_param("sssssi", $name, $email, $phone_number, $hashed, $photo_name, $roletype);
+        // profile_pic column is NOT NULL: store an empty value when no photo was uploaded
+        $photo_value = $photo_name ?? '';
+        $stmt->bind_param("sssssi", $name, $email, $phone_number, $hashed, $photo_value, $roletype);
 
         if ($stmt->execute()) {
             $success = true;

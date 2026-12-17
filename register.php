@@ -105,7 +105,9 @@ if (empty($errors)) {
         die("Prepare failed: " . $con->error);
     }
 
-    $stmt->bind_param("sssssi", $name, $email, $phone_number, $hashed, $photo_name, $roletype);
+    // profile_pic column is NOT NULL: store an empty value when no photo was uploaded
+    $photo_value = $photo_name ?? '';
+    $stmt->bind_param("sssssi", $name, $email, $phone_number, $hashed, $photo_value, $roletype);
 
     if ($stmt->execute()) {
         $success = "Your account has been created successfully! <a href='login.php'>Sign in now →</a>";
