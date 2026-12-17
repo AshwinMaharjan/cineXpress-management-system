@@ -6,9 +6,11 @@ On your PC it still works with XAMPP at `http://localhost/updated_cinema_hall` e
 ## 1. Database (TiDB Cloud, same instance as your other projects)
 1. In the **SQL Editor** run `CREATE DATABASE cinexpress;` then `USE cinexpress;`
 2. Paste everything from `cinexpress_tidb.sql` and run it (not `dbmovies.sql`, which starts with
-   `CREATE DATABASE`/`USE dbmovies` lines).
+   `CREATE DATABASE`/`USE dbmovies` lines and differs from the real database's column types).
 3. `SHOW TABLES;` should list 8 tables.
-4. Import your movies, theaters, users and bookings (data file made from your local database).
+4. Import your movies, theaters, users and bookings with a data file made from a phpMyAdmin export.
+
+`cinexpress_tidb.sql` matches the structure of the real `dbmovies` database on XAMPP.
 
 ## 2. Website (Render)
 **New → Web Service** → `cineXpress-management-system` → Docker, Singapore, Free.
